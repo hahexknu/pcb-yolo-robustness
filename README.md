@@ -6,18 +6,10 @@ It trains YOLOv8n, YOLO11n and YOLO26n (and their L variants) on DsPCBSD+, evalu
 
 ## Contents
 
-- `code/`: data preparation, training, evaluation, failure analysis, timing and figure scripts
-- `results/`: summary CSV files behind the reported tables and figures
+- `code/`: data preparation, training, evaluation, failure analysis and timing scripts
+- `results/`: summary CSV files behind the reported results
 
 The dataset, trained weights and corrupted images are not included. The scripts regenerate the corrupted images from fixed seeds.
-
-## Check the figures without a GPU
-
-```
-pip install -r requirements.txt
-python code/make_figures.py
-```
-
 
 ## Full reproduction
 
@@ -53,7 +45,6 @@ python -c "from ultralytics.utils.downloads import attempt_download_asset as d; 
 | 16 | `evaluate_noise_replicates_scale.py` | Nano vs. L across noise realizations |
 | 17 | `analyze_failures.py` | Recall by box size, per-class AP, CFO errors |
 | 18 | `analyze_noiseaug_failures.py` | The same analysis for the augmented models |
-
 
 ## Notes
 
