@@ -1,6 +1,6 @@
 # Robustness of lightweight YOLO detectors for PCB inspection
 
-Code for the manuscript *"Severity-Dependent Robustness and Failure Modes of Lightweight YOLO Detectors for Printed Circuit Board Inspection"*.
+Code for the manuscript *"Corruption Robustness of Lightweight YOLO Detectors for PCB Defect Inspection: Failure Analysis and Mitigation"*.
 
 It trains YOLOv8n, YOLO11n and YOLO26n (and their L variants) on DsPCBSD+, evaluates them under graded Gaussian noise, motion blur and illumination changes, analyses the failures, and compares a 3×3 Gaussian inference filter with training-time noise augmentation.
 
