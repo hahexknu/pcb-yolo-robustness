@@ -54,10 +54,7 @@ python -c "from ultralytics.utils.downloads import attempt_download_asset as d; 
 | 16 | `evaluate_noise_replicates_scale.py` | Nano vs. L across noise realizations |
 | 17 | `analyze_failures.py` | Recall by box size, per-class AP, CFO errors |
 | 18 | `analyze_noiseaug_failures.py` | The same analysis for the augmented models |
-| 19 | `analyze_failures.py --figure-only`, then `plot_paired_example.py` | Fig. 6 |
-| 20 | `make_figures.py --results experiment/benchmark` | Figs. 1–5 from your own run |
 
-To create the conference conditions without repeating the conference training, replace step 1 with `prepare_robustness.py --dataset <Data_YOLO> --output experiment/robust_sets`. Step 10 then needs `--runs experiment/benchmark/runs/s0`.
 
 ## Notes
 
