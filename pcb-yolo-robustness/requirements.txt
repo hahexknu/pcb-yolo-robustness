@@ -1,7 +1,0 @@
-# Install a CUDA build of PyTorch first (paper: PyTorch 2.12.0, Python 3.13).
-ultralytics==8.4.3
-opencv-python
-numpy
-matplotlib
-Pillow
-PyYAML
