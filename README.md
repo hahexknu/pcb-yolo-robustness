@@ -18,7 +18,6 @@ pip install -r requirements.txt
 python code/make_figures.py
 ```
 
-This draws Figs. 2–5 from `results/` into `figures/`. Fig. 1 also needs the images from step 1 below.
 
 ## Full reproduction
 
